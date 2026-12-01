@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HM TEX — Cipadu Tangerang Selatan</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    /* Tipografi utama & palet warna elegan HM TEX */
+    body {
+      font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #FAF7F2;
+      color: #2A211E;
+      font-variant-numeric: tabular-nums;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .font-serif-display {
+      font-family: 'Playfair Display', Georgia, serif;
+      letter-spacing: -0.01em;
+    }
+
+    h1 {
+      line-height: 1.12;
+    }
+
+    h2 {
+      line-height: 1.18;
+    }
+
+    h3 {
+      line-height: 1.24;
+    }
+
+    .brand-maroon {
+      color: #7A1C32;
+    }
+
+    .bg-brand-maroon {
+      background-color: #7A1C32;
+    }
+
+    .border-brand-maroon {
+      border-color: #7A1C32;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+  <!-- Header Toko -->
+  <header class="sticky top-0 z-30 bg-[#FAF7F2]/95 backdrop-blur border-b border-[#E6DDD0]">
+    <div class="max-w-xl mx-auto px-4 py-3 flex items-center gap-3">
+      <div class="w-11 h-11 rounded-full bg-white border border-[#DEC9A4] flex items-center justify-center shadow-sm shrink-0 overflow-hidden">
+        <svg class="w-7 h-7" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo HM TEX">
+          <rect x="34" y="20" width="9" height="80" fill="#7A1C32" />
+          <rect x="77" y="20" width="9" height="80" fill="#7A1C32" />
+          <path d="M22 36L22 76H30V48.5L60 66L90 48.5V76H98V36L60 57.5L22 36Z" fill="#7A1C32" />
+        </svg>
+      </div>
+      <div class="min-w-0">
+        <div class="font-serif-display font-bold text-lg leading-tight text-[#231917]">HM TEX</div>
+        <div class="text-[11px] font-semibold tracking-wider uppercase brand-maroon truncate">
+          CIPADU TANGERANG SELATAN
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Konten Utama -->
+  <main class="flex-1 max-w-xl w-full mx-auto px-4 pt-5 pb-24">
+    <!-- TAB BERANDA -->
+    <section id="page-home" class="page-section space-y-5">
+      <!-- Hero Card -->
+      <div class="rounded-3xl bg-[#F3ECE0] border border-[#E2D5C1] p-5 sm:p-6 shadow-sm">
+        <span class="inline-block text-[11px] font-bold tracking-wider uppercase px-3.5 py-1.5 rounded-full bg-[#FCF9F5] border border-[#DEC9A4] brand-maroon mb-4">
+          TANGERANG &bull; ECER &amp; ROLL
+        </span>
+        <h1 class="text-3xl sm:text-[34px] font-bold text-[#231917] leading-[1.15]">
+          Satu Tempat, Beragam Kain untuk Setiap Kebutuhan.
+        </h1>
+        <p class="mt-3.5 text-sm text-[#5C4F49] leading-relaxed">
+          Selamat datang di HM TEX, rumah kain terpercaya tempat setiap helai benang menghadirkan kenyamanan, keindahan jatuh bahan, dan ketenangan saat Anda berkarya maupun berproduksi.
+        </p>
+        <div class="mt-5">
+          <button type="button" onclick="switchTab('catalog')" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#231917] text-[#FAF7F2] text-sm font-semibold shadow-sm hover:bg-[#3A2824] transition">
+            <span>Jelajahi Katalog</span>
+            <span aria-hidden="true">&rarr;</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Official Store & Konsultasi -->
+      <div class="rounded-3xl bg-[#F3ECE0] border border-[#E2D5C1] p-5 shadow-sm space-y-4">
+        <div>
+          <h2 class="text-xl font-bold text-[#231917]">Official Store &amp; Konsultasi</h2>
+          <p class="mt-1 text-sm text-[#5C4F49] leading-relaxed">
+            Tanya stok warna, konsultasi jenis bahan, atau belanja langsung melalui toko resmi kami.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-3 gap-2.5">
+          <a href="https://wa.me/62817768130" target="_blank" rel="noopener noreferrer" class="rounded-2xl bg-[#FCF9F5] border border-[#E2D5C1] py-3 px-2 flex flex-col items-center justify-center gap-1.5 hover:border-[#C5A87A] transition">
+            <svg class="w-5 h-5 text-[#25D366]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm5.79 14.07c-.24.68-1.41 1.3-1.97 1.38-.5.07-1.15.1-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07s.76-2.18 1.03-2.48c.27-.3.6-.37.8-.37.2 0 .4.01.58.01.19 0 .44-.07.69.52.25.6.86 2.1.94 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.51-.15.18-.32.4-.45.53-.15.15-.31.31-.13.61.18.3.79 1.3 1.69 2.1 1.16 1.03 2.14 1.35 2.44 1.5.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.77.84 2.08.99.3.15.5.23.58.36.08.13.08.76-.16 1.44z" />
+            </svg>
+            <span class="text-xs font-semibold text-[#2A211E]">WhatsApp</span>
+          </a>
+
+          <a href="https://s.shopee.co.id/8KrTpzrxhZ" target="_blank" rel="noopener noreferrer" class="rounded-2xl bg-[#FCF9F5] border border-[#E2D5C1] py-3 px-2 flex flex-col items-center justify-center gap-1.5 hover:border-[#C5A87A] transition">
+            <svg class="w-5 h-5 text-[#EE4D2D]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M18.5 7h-2.25a4.25 4.25 0 0 0-8.5 0H5.5A1.5 1.5 0 0 0 4 8.5v11A1.5 1.5 0 0 0 5.5 21h13a1.5 1.5 0 0 0 1.5-1.5v-11A1.5 1.5 0 0 0 18.5 7zM12 4.5A2.75 2.75 0 0 1 14.75 7h-5.5A2.75 2.75 0 0 1 12 4.5zm1.95 11.4c-.42.42-1.08.6-1.95.6-.88 0-1.64-.2-2.25-.6l.65-1.15c.47.31 1.05.47 1.63.47.62 0 1.05-.24 1.05-.67 0-.45-.45-.68-1.22-.94-.94-.32-1.78-.74-1.78-1.78 0-.96.78-1.65 1.92-1.65.72 0 1.38.2 1.88.55l-.62 1.12c-.4-.27-.86-.41-1.28-.41-.52 0-.84.22-.84.57 0 .38.4.58 1.18.85.98.34 1.82.76 1.82 1.85 0 .45-.16.84-.49 1.19z" />
+            </svg>
+            <span class="text-xs font-semibold text-[#2A211E]">Shopee</span>
+          </a>
+
+          <a href="https://www.tiktok.com/@hm.kain" target="_blank" rel="noopener noreferrer" class="rounded-2xl bg-[#FCF9F5] border border-[#E2D5C1] py-3 px-2 flex flex-col items-center justify-center gap-1.5 hover:border-[#C5A87A] transition">
+            <svg class="w-5 h-5 text-[#111827]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
+            </svg>
+            <span class="text-xs font-semibold text-[#2A211E]">TikTok</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Ulasan Pelanggan -->
+      <div class="space-y-3 pt-1">
+        <div class="flex items-center justify-between gap-2">
+          <h2 class="text-xl font-bold text-[#231917]">Ulasan Pelanggan</h2>
+          <div class="flex items-center gap-1.5 text-xs font-bold text-[#2A211E] bg-[#F3ECE0] border border-[#E2D5C1] px-2.5 py-1 rounded-full">
+            <span class="text-[#C6923A] text-sm">&#9733;</span>
+            <span>4.9 / 5.0</span>
+          </div>
+        </div>
+
+        <div class="flex gap-3 overflow-x-auto pb-1">
+          <div class="min-w-[74%] sm:min-w-[245px] max-w-[260px] rounded-2xl bg-[#F3ECE0] border border-[#E2D5C1] p-3.5 flex flex-col justify-between shrink-0">
+            <div>
+              <div class="text-[#C6923A] text-xs tracking-tight mb-1.5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="text-xs text-[#2A211E] leading-snug line-clamp-3">
+                "Bahan bagus, jatuh bahannya rapi, dan pengiriman cepat. Sangat memuaskan untuk produksi."
+              </p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-[#E2D5C1]">
+              <div class="text-xs font-bold text-[#231917] truncate">tatiharyatigunawan</div>
+              <div class="text-[11px] text-[#6B5D55] truncate">Katun Silky &bull; Rose Blush</div>
+            </div>
+          </div>
+
+          <div class="min-w-[74%] sm:min-w-[245px] max-w-[260px] rounded-2xl bg-[#F3ECE0] border border-[#E2D5C1] p-3.5 flex flex-col justify-between shrink-0">
+            <div>
+              <div class="text-[#C6923A] text-xs tracking-tight mb-1.5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="text-xs text-[#2A211E] leading-snug line-clamp-3">
+                "Cocok untuk gamis dan dress karena kainnya jatuh, adem, dan mudah dijahit."
+              </p>
+            </div>
+            <div class="mt-2.5 pt-2 border-t border-[#E2D5C1]">
+              <div class="text-xs font-bold text-[#231917] truncate">mahdun.mushy</div>
+              <div class="text-[11px] text-[#6B5D55] truncate">Silk Premium &bull; Silk Ivory</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="store-card-home"></div>
+    </section>
+
+    <!-- TAB KATALOG -->
+    <section id="page-catalog" class="page-section hidden space-y-4">
+      <div class="rounded-3xl bg-[#F3ECE0] border border-[#E2D5C1] p-4 sm:p-5 shadow-sm space-y-3.5">
+        <div class="flex items-start justify-between gap-2">
+          <div>
+            <span class="inline-block text-[10px] font-bold tracking-wider uppercase px-2.5 py-1 rounded-full bg-[#FCF9F5] border border-[#DEC9A4] brand-maroon mb-1.5">
+              KOLEKSI TEKSTIL
+            </span>
+            <h2 class="text-2xl font-bold text-[#231917]">Katalog Kain HM TEX</h2>
+            <p class="text-xs sm:text-sm text-[#5C4F49] mt-0.5">
+              Pilih kain untuk melihat variasi warna, jatuh bahan, dan tautan order.
+            </p>
+          </div>
+          <span id="catalog-count-badge" class="text-xs font-bold px-3 py-1 rounded-full bg-[#FCF9F5] border border-[#E2D5C1] text-[#2A211E] shrink-0">
+            7 Jenis
+          </span>
+        </div>
+
+        <!-- Pencarian Kain -->
+        <div class="relative">
+          <input
+            id="catalog-search"
+            type="text"
+            oninput="filterCatalog()"
+            placeholder="Cari nama kain atau karakter bahan..."
+            class="w-full rounded-2xl bg-[#FCF9F5] border border-[#DEC9A4] pl-9 pr-9 py-2.5 text-xs sm:text-sm text-[#231917] placeholder-[#8A7B70] focus:outline-none focus:border-brand-maroon transition"
+          />
+          <svg class="w-4 h-4 text-[#7A6B60] absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <button
+            id="catalog-clear-btn"
+            type="button"
+            onclick="clearCatalogSearch()"
+            aria-label="Hapus pencarian"
+            class="hidden w-6 h-6 rounded-full bg-[#E8DEC8] text-[#3B2E2A] text-xs font-bold items-center justify-center absolute right-2.5 top-1/2 -translate-y-1/2 hover:bg-[#DEC9A4] transition">
+            &times;
+          </button>
+        </div>
+
+        <!-- Filter Cepat -->
+        <div id="catalog-filters" class="flex items-center gap-2 overflow-x-auto pb-1">
+          <button type="button" data-filter="all" onclick="setCatalogFilter('all')" class="catalog-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#231917] text-[#FAF7F2] shrink-0 transition">
+            Semua Kain
+          </button>
+          <button type="button" data-filter="flowy" onclick="setCatalogFilter('flowy')" class="catalog-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#FCF9F5] border border-[#E2D5C1] text-[#4A3E39] hover:border-[#C5A87A] shrink-0 transition">
+            Jatuh &amp; Flowy
+          </button>
+          <button type="button" data-filter="adem" onclick="setCatalogFilter('adem')" class="catalog-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#FCF9F5] border border-[#E2D5C1] text-[#4A3E39] hover:border-[#C5A87A] shrink-0 transition">
+            Adem &amp; Harian
+          </button>
+          <button type="button" data-filter="pesta" onclick="setCatalogFilter('pesta')" class="catalog-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#FCF9F5] border border-[#E2D5C1] text-[#4A3E39] hover:border-[#C5A87A] shrink-0 transition">
+            Kilap &amp; Elegan
+          </button>
+        </div>
+      </div>
+
+      <div id="catalog-grid" class="grid grid-cols-2 gap-2.5 items-start"></div>
+
+      <div id="catalog-empty" class="hidden rounded-3xl bg-[#FCF9F5] border border-[#E2D5C1] p-6 text-center space-y-2">
+        <div class="font-serif-display font-bold text-xl text-[#231917]">Kain Tidak Ditemukan</div>
+        <p class="text-xs sm:text-sm text-[#6B5D55]">Coba kata kunci lain atau reset filter katalog.</p>
+        <button type="button" onclick="resetCatalogFilters()" class="mt-2 inline-flex items-center justify-center px-4 py-2 rounded-xl bg-[#231917] text-[#FAF7F2] text-xs font-semibold">
+          Tampilkan Semua Kain
+        </button>
+      </div>
+    </section>
+
+    <!-- TAB ORDER -->
+    <section id="page-order" class="page-section hidden space-y-5">
+      <div>
+        <h2 class="text-2xl font-bold text-[#231917]">Sistem Order HM TEX</h2>
+        <p class="text-sm text-[#5C4F49] mt-1">Pilih jalur pemesanan sesuai kebutuhan ecer/meteran atau rolan.</p>
+      </div>
+
+      <!-- Kartu Ecer / Meteran -->
+      <div class="rounded-3xl bg-[#FCF9F5] border border-[#E2D5C1] p-5 shadow-sm space-y-4">
+        <div class="flex items-center justify-between gap-2 flex-wrap">
+          <span class="text-[11px] font-bold tracking-wider uppercase px-3 py-1 rounded-full bg-[#F3ECE0] border border-[#DEC9A4] text-[#3B2E2A]">
+            Ecer &amp; Meteran
+          </span>
+          <span class="text-xs font-semibold text-[#1B6B4A] bg-[#E8F4EE] px-3 py-1 rounded-full">
+            Gratis Ongkir Jabodetabek (Min. 25m)
+          </span>
+        </div>
+
+        <div>
+          <h3 class="text-xl font-bold text-[#231917]">Belanja Ecer atau Meteran</h3>
+          <p class="mt-1.5 text-sm text-[#5C4F49] leading-relaxed">
+            Untuk pembelian ecer atau meteran bisa langsung checkout di <strong>TikTok</strong> atau <strong>Shopee</strong>. Ingin pesan langsung? Hubungi <strong>WhatsApp</strong> dan dapatkan <strong>gratis ongkir se-Jabodetabek minimal 25 meter</strong>.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2.5">
+          <a href="https://www.tiktok.com/@hm.kain" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 py-3 px-3 rounded-2xl bg-[#231917] text-[#FAF7F2] text-sm font-semibold shadow-sm hover:bg-[#3A2824] transition">
+            <span>Order di TikTok</span>
+          </a>
+          <a href="https://s.shopee.co.id/8KrTpzrxhZ" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 py-3 px-3 rounded-2xl bg-brand-maroon text-[#FAF7F2] text-sm font-semibold shadow-sm hover:opacity-95 transition">
+            <span>Order di Shopee</span>
+          </a>
+        </div>
+
+        <a href="https://wa.me/62817768130?text=Halo%20HM%20TEX%2C%20saya%20ingin%20order%20kain%20ecer%20%2F%20meteran." target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-2.5 py-3.5 px-4 rounded-2xl bg-[#1B6B4A] text-white text-sm font-semibold shadow-sm hover:opacity-95 transition">
+          <span>Pesan WA &mdash; Konsultasi &amp; Gratis Ongkir</span>
+        </a>
+      </div>
+
+      <!-- Kartu Grosir Rolan -->
+      <div class="rounded-3xl bg-[#FCF9F5] border border-[#E2D5C1] p-5 shadow-sm space-y-4">
+        <div class="flex items-center justify-between gap-2 flex-wrap">
+          <span class="text-[11px] font-bold tracking-wider uppercase px-3 py-1 rounded-full bg-[#F3ECE0] border border-[#DEC9A4] text-[#3B2E2A]">
+            Grosir Rolan
+          </span>
+          <span class="text-xs font-semibold brand-maroon">Khusus via WhatsApp</span>
+        </div>
+
+        <div>
+          <h3 class="text-xl font-bold text-[#231917]">Pembelian Rolan</h3>
+          <p class="mt-1.5 text-sm text-[#5C4F49] leading-relaxed">
+            Untuk pemesanan rolan, silakan hubungi admin langsung lewat <strong>WhatsApp</strong> untuk cek stok roll, warna, dan ketersediaan kain.
+          </p>
+        </div>
+
+        <a href="https://wa.me/62817768130?text=Halo%20HM%20TEX%2C%20saya%20ingin%20tanya%20stok%20kain%20rolan." target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-2.5 py-3.5 px-4 rounded-2xl bg-[#231917] text-[#FAF7F2] text-sm font-semibold shadow-sm hover:bg-[#3A2824] transition">
+          <span>Order Rolan via WhatsApp</span>
+        </a>
+      </div>
+
+      <div id="store-card-order"></div>
+    </section>
+
+    <!-- TAB MAPS -->
+    <section id="page-maps" class="page-section hidden space-y-4">
+      <div>
+        <h2 class="text-2xl font-bold text-[#231917]">Lokasi HM TEX</h2>
+        <p class="text-sm text-[#5C4F49] mt-1">Jl. KH. Wahid Hasyim (dekat Zea tex &amp; Gg. Musholla), Cipadu, Tangerang Selatan.</p>
+      </div>
+
+      <div class="rounded-3xl bg-[#FCF9F5] border border-[#E2D5C1] overflow-hidden shadow-sm">
+        <div class="w-full h-72 bg-[#F3ECE0]">
+          <iframe
+            title="Lokasi HM TEX"
+            src="https://www.google.com/maps?q=HM+TEX+Jl.+KH.+Wahid+Hasyim&output=embed"
+            class="w-full h-full border-0"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+        </div>
+
+        <div class="p-4 space-y-3">
+          <div class="flex items-start justify-between gap-3">
+            <div>
+              <div class="font-bold text-base text-[#231917]">HM TEX &mdash; Toko Kain Sutra</div>
+              <div class="text-xs text-[#6B5D55] mt-0.5">
+                Jl. KH. Wahid Hasyim (dekat Zea tex, Tifa Tex's &amp; Gg. Musholla), Cipadu, Tangerang Selatan
+              </div>
+            </div>
+            <button type="button" onclick="copyAddress()" class="px-3 py-1.5 rounded-xl bg-[#F3ECE0] border border-[#DEC9A4] text-xs font-semibold text-[#2A211E] hover:bg-[#E8DEC8] shrink-0 transition">
+              Salin Alamat
+            </button>
+          </div>
+
+          <div class="grid grid-cols-2 gap-2.5 pt-1">
+            <a href="https://www.google.com/maps/search/?api=1&query=HM+TEX+Jl.+KH.+Wahid+Hasyim" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center py-2.5 px-3 rounded-xl bg-brand-maroon text-[#FAF7F2] text-xs sm:text-sm font-semibold hover:opacity-95 transition">
+              Buka di Google Maps
+            </a>
+            <a href="https://wa.me/62817768130?text=Halo%20HM%20TEX%2C%20boleh%20minta%20patokan%20lokasi%20toko%3F" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center py-2.5 px-3 rounded-xl bg-[#E8F4EE] text-[#1B6B4A] text-xs sm:text-sm font-semibold hover:bg-[#D8ECE2] transition">
+              Tanya Lokasi WA
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div id="store-card-maps"></div>
+    </section>
+  </main>
+
+  <!-- Modal Detail Kain -->
+  <div id="product-modal" class="fixed inset-0 z-50 hidden bg-[#1A1210]/55 backdrop-blur-[1px] flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="bg-[#FAF7F2] w-full max-w-md rounded-t-3xl sm:rounded-3xl max-h-[92vh] flex flex-col overflow-hidden shadow-xl border border-[#E2D5C1]">
+      <!-- Top Bar Panah Kembali -->
+      <div class="px-4 py-3 bg-[#FCF9F5] border-b border-[#E6DDD0] flex items-center justify-between">
+        <button type="button" onclick="closeProductModal()" aria-label="Kembali ke katalog" class="w-9 h-9 rounded-full hover:bg-[#F3ECE0] text-[#231917] flex items-center justify-center transition">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 12H5"></path>
+            <path d="m12 19-7-7 7-7"></path>
+          </svg>
+        </button>
+        <span id="modal-category-badge" class="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-[#F3ECE0] border border-[#DEC9A4] text-[#3B2E2A]">
+          KATALOG
+        </span>
+        <div class="w-9"></div>
+      </div>
+
+      <div class="overflow-y-auto flex-1 bg-[#FCF9F5]">
+        <!-- Pratinjau Foto Utama Rasio 1:1 -->
+        <div class="relative w-full aspect-square overflow-hidden bg-[#F3ECE0] flex items-center justify-center">
+          <img id="modal-fabric-img" src="" alt="" class="hidden w-full h-full object-cover" />
+          <div id="modal-fabric-fallback" class="w-full h-full flex flex-col items-center justify-center p-6 text-center gap-3">
+            <div id="modal-color-circle" class="w-24 h-24 rounded-full border-4 border-[#FCF9F5] shadow-md"></div>
+            <span id="modal-color-label" class="px-3.5 py-1 rounded-full bg-[#FCF9F5]/95 text-xs font-semibold text-[#231917] shadow-sm">
+              Variasi Warna
+            </span>
+          </div>
+          <span class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-[#FCF9F5]/95 border border-[#DEC9A4] text-[11px] font-bold brand-maroon shadow-sm">
+            HM TEX
+          </span>
+          <span id="modal-counter-badge" class="absolute bottom-3 right-3 px-2.5 py-0.5 rounded-full bg-[#231917]/75 text-[#FAF7F2] text-xs font-medium">
+            1/3
+          </span>
+        </div>
+
+        <!-- Thumbnail Variasi -->
+        <div class="px-4 pt-3 pb-2.5 border-b border-[#EAE1D3]">
+          <div class="flex items-center justify-between text-xs mb-2">
+            <span id="modal-variant-count" class="font-medium text-[#2A211E]">3 Variasi Tersedia</span>
+            <span id="modal-variant-caption" class="text-[11px] text-[#6B5D55]">Pilih warna/motif</span>
+          </div>
+          <div id="modal-variant-list" class="flex items-center gap-2 overflow-x-auto pb-1"></div>
+          <p class="mt-2 text-[11px] text-[#6B5D55]">
+            Motif lain klik tombol di bawah
+          </p>
+        </div>
+
+        <!-- Badge Star, Judul & Deskripsi -->
+        <div class="px-4 py-3 space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-semibold text-[#1B6B4A]">Ecer &bull; Harga di Shopee per 0,5 m</span>
+            <span id="modal-sold-count" class="text-xs text-[#5C4F49] shrink-0"></span>
+          </div>
+
+          <div class="flex items-start gap-1.5">
+            <span class="mt-0.5 shrink-0 text-[10px] font-bold px-1.5 py-0.5 rounded bg-brand-maroon text-[#FAF7F2] leading-none">
+              Star
+            </span>
+            <h3 id="modal-fabric-name" class="text-[15px] font-semibold text-[#231917] leading-snug">
+              Nama Kain
+            </h3>
+          </div>
+
+          <p id="modal-fabric-desc" class="text-xs text-[#5C4F49] leading-relaxed"></p>
+        </div>
+
+        <!-- Bar Pengiriman & COD-Cek Dulu -->
+        <div class="border-t border-[#EAE1D3] divide-y divide-[#EAE1D3] text-xs">
+          <div class="px-4 py-3 flex items-center justify-between gap-3">
+            <div class="flex items-start gap-2.5">
+              <span class="text-[#1B6B4A] font-bold text-sm mt-0.5">&#128666;</span>
+              <div>
+                <div class="font-semibold text-[#1B6B4A]">
+                  Pengiriman Cepat &amp; Gratis Ongkir*
+                </div>
+                <div class="text-[11px] text-[#6B5D55] mt-0.5">
+                  Tersedia ecer, meteran, maupun grosir roll langsung dari HM TEX.
+                </div>
+              </div>
+            </div>
+            <span class="text-[#8A7B70] text-base">&rsaquo;</span>
+          </div>
+
+          <div class="px-4 py-3 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-2.5">
+              <span class="brand-maroon font-bold text-sm">&#128737;</span>
+              <span class="font-medium text-[#2A211E]">COD-Cek Dulu</span>
+            </div>
+            <span class="text-[#8A7B70] text-base">&rsaquo;</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tombol Order Sticky di Bawah Modal -->
+      <div class="p-3.5 bg-[#F3ECE0] border-t border-[#E2D5C1] shrink-0">
+        <a id="modal-shopee-link" href="https://s.shopee.co.id/" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center py-3 px-4 rounded-2xl bg-brand-maroon text-[#FAF7F2] text-sm font-semibold hover:opacity-95 transition">
+          Order di Shopee
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notifikasi -->
+  <div id="toast" class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 hidden px-4 py-2 rounded-full bg-[#231917] text-[#FAF7F2] text-xs font-semibold shadow-lg">
+    Tersalin!
+  </div>
+
+  <!-- Navigasi Bawah -->
+  <nav class="fixed bottom-0 inset-x-0 z-30 bg-[#FCF9F5]/95 backdrop-blur border-t border-[#E6DDD0]">
+    <div class="max-w-xl mx-auto grid grid-cols-4 py-2">
+      <button type="button" data-tab="home" onclick="switchTab('home')" class="nav-btn flex flex-col items-center gap-0.5 py-1 text-xs font-semibold brand-maroon">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+          <polyline points="9 22 9 12 15 12 15 22"></polyline>
+        </svg>
+        <span>Beranda</span>
+      </button>
+      <button type="button" data-tab="catalog" onclick="switchTab('catalog')" class="nav-btn flex flex-col items-center gap-0.5 py-1 text-xs font-medium text-[#6B5D55]">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect width="7" height="7" x="3" y="3" rx="1"></rect>
+          <rect width="7" height="7" x="14" y="3" rx="1"></rect>
+          <rect width="7" height="7" x="14" y="14" rx="1"></rect>
+          <rect width="7" height="7" x="3" y="14" rx="1"></rect>
+        </svg>
+        <span>Katalog</span>
+      </button>
+      <button type="button" data-tab="order" onclick="switchTab('order')" class="nav-btn flex flex-col items-center gap-0.5 py-1 text-xs font-medium text-[#6B5D55]">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+          <path d="M3 6h18"></path>
+          <path d="M16 10a4 4 0 0 1-8 0"></path>
+        </svg>
+        <span>Order</span>
+      </button>
+      <button type="button" data-tab="maps" onclick="switchTab('maps')" class="nav-btn flex flex-col items-center gap-0.5 py-1 text-xs font-medium text-[#6B5D55]">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+          <circle cx="12" cy="10" r="3"></circle>
+        </svg>
+        <span>Maps</span>
+      </button>
+    </div>
+  </nav>
+
+  <script>
+    // Daftar katalog kain HM TEX yang tersusun rapi
+    const FABRICS = [
+      {
+        name: "Katun silky",
+        category: "Adem & Jatuh",
+        tags: ["adem", "flowy"],
+        soldText: "Ecer & Roll",
+        description: "Lebar ±150 cm. Perpaduan serat katun yang adem dan sentuhan lembut silky dengan jatuh bahan rapi. Nyaman untuk gamis, tunik, daster premium, maupun kemeja.",
+        shopeeUrl: "https://s.shopee.co.id/5VXKrFBeU3",
+        tiktokUrl: "https://www.tiktok.com/@hm.kain",
+        coverUrl: "https://raw.githubusercontent.com/hmtex-id/Hm.id/main/IMG_2203.jpeg",
+        variants: [
+          { name: "Soft Ivory", color: "#F2EDE4", photoUrl: "https://raw.githubusercontent.com/hmtex-id/Hm.id/main/IMG_2203.jpeg" },
+          { name: "Dusty Mauve", color: "#CFA7B0", photoUrl: "https://raw.githubusercontent.com/hmtex-id/Hm.id/main/IMG_2204.jpeg" },
+          { name: "Slate Blue", color: "#B8C7D4", photoUrl: "https://raw.githubusercontent.com/hmtex-id/Hm.id/main/IMG_2205.jpeg" }
+        ]
+      },
+      {
+        name: "Katun paris",
+        category: "Ringan & Adem",
+        tags: ["adem"],
+        soldText: "Ecer & Roll",
+        description: "Lebar ±115–150 cm. Karakter kain ringan, berpori halus, dan sejuk di kulit. Ideal untuk hijab, blouse, kemeja santai, dan busana sehari-hari.",
+        shopeeUrl: "https://s.shopee.co.id/2gD9Ul4oKT",
+        tiktokUrl: "https://www.tiktok.com/@hm.kain",
+        coverUrl: "https://raw.githubusercontent.com/hmtex-id/Hm.id/main/IMG_2216.jpeg",
+        variants: [
+          { name: "Soft Ivory", color: "#F2EDE4", photoUrl: "https://raw.githubusercontent.com/hmtex-id/Hm.id/main/IMG_2213.jpeg" },
+          { name: "Dusty Mauve", color: "#CFA7B0", photoUrl: "https://raw.githubusercontent.com/hmtex-id/Hm.id/main/IMG_2214.jpeg" },
+          { name: "Slate Blue", color: "#B8C7D4", photoUrl: "https://raw.githubusercontent.com/hmtex-id/Hm.id/main/IMG_2215.jpeg" }
+        ]
+      },
+      {
+        name: "Sifon & ceruty",
+        category: "Transparan & Ringan",
+        tags: ["flowy"],
+        soldText: "Ecer & Roll",
+        description: "Lebar ±150 cm. Kain tipis melayang dengan drape lembut. Cocok untuk layer dress, outer, selendang, dan aksen busana wanita.",
+        shopeeUrl: "https://s.shopee.co.id/7VIPHA9D5Y",
+        tiktokUrl: "https://www.tiktok.com/@hm.kain",
+        coverUrl: "https://raw.githubusercontent.com/hmtex-id/Hm.id/main/fb728c84-0397-8a90-ae41-ec7f85aada80.webp",
+        variants: [
+          { name: "Floral Peach", color: "#ECC3B2", photoUrl: "https://raw.githubusercontent.com/hmtex-id/Hm.id/main/fb728c84-0397-8a90-ae41-ec7f85aada80.webp" },
+          { name: "Pearl Cream", color: "#F1ECE2", photoUrl: "https://raw.githubusercontent.com/hmtex-id/Hm.id/main/62aed0a9-3a87-05cf-ef06-24c3e175b9b8.jpeg" },
+          { name: "Dusty Rose", color: "#D9A7B0", photoUrl: "https://raw.githubusercontent.com/hmtex-id/Hm.id/main/Sifon%20sutra.png" }
+        ]
+      },
+      {
+        name: "Ceruty uragiri",
+        category: "Flowy & Tekstur Halus",
+        tags: ["flowy"],
+        soldText: "Ecer & Roll",
+        description: "Lebar ±150 cm. Varian ceruty dengan tekstur khas yang terasa lebih berisi dan jatuh cantik untuk gamis, tunik, maupun setelan.",
+        shopeeUrl: "https://s.shopee.co.id/9Kk3RwVCY2",
+        tiktokUrl: "https://www.tiktok.com/@hm.kain",
+        coverUrl: "https://raw.githubusercontent.com/hmtex-id/Hm.id/main/b781a76c-2c3e-db6f-a0b2-afe7305c107c.jpeg",
+        variants: [
+          { name: "Oatmeal Latte", color: "#D6C3AE", photoUrl: "https://raw.githubusercontent.com/hmtex-id/Hm.id/main/e7d87858-e9c3-2495-c3e9-081d463d03ac.jpeg" },
+          { name: "Olive Stone", color: "#B5BA9E", photoUrl: "https://raw.githubusercontent.com/hmtex-id/Hm.id/main/e4dfb526-c941-9605-9d22-05349852b049.jpeg" },
+          { name: "Plum Berry", color: "#8C5A6A", photoUrl: "https://raw.githubusercontent.com/hmtex-id/Hm.id/main/b781a76c-2c3e-db6f-a0b2-afe7305c107c.jpeg" }
+        ]
+      },
+      {
+        name: "Satin",
+        category: "Halus & Berkilau",
+        tags: ["pesta", "flowy"],
+        soldText: "Ecer & Roll",
+        description: "Lebar ±150 cm. Permukaan halus dengan kilau lembut yang memberi kesan rapi dan elegan untuk busana pesta, kebaya, maupun gaun.",
+        shopeeUrl: "https://s.shopee.co.id/8fUMg5g1eE",
+        tiktokUrl: "https://www.tiktok.com/@hm.kain",
+        coverUrl: "https://raw.githubusercontent.com/hmtex-id/Hm.id/main/IMG_2235.jpeg",
+        variants: [
+          { name: "Champagne Gold", color: "#E3C896", photoUrl: "https://raw.githubusercontent.com/hmtex-id/Hm.id/main/IMG_2235.jpeg" },
+          { name: "Midnight Navy", color: "#4E637A", photoUrl: "https://raw.githubusercontent.com/hmtex-id/Hm.id/main/IMG_2234.jpeg" },
+          { name: "Crimson Velvet", color: "#9E3B4B", photoUrl: "https://raw.githubusercontent.com/hmtex-id/Hm.id/main/IMG_2233.jpeg" }
+        ]
+      },
+      {
+        name: "Silk premium",
+        category: "Mewah & Jatuh",
+        tags: ["pesta", "flowy"],
+        soldText: "Ecer & Roll",
+        description: "Lebar ±150 cm. Kilau elegan dengan jatuh kain yang luwes dan nyaman di kulit. Cocok untuk dress formal, bridel, dan busana istimewa.",
+        shopeeUrl: "https://s.shopee.co.id/6VPs6kqGU1",
+        tiktokUrl: "https://www.tiktok.com/@hm.kain",
+        coverUrl: "https://raw.githubusercontent.com/hmtex-id/Hm.id/main/IMG_2240.jpeg",
+        variants: [
+          { name: "Silk Ivory", color: "#EFE8DC", photoUrl: "https://raw.githubusercontent.com/hmtex-id/Hm.id/main/IMG_2241.jpeg" },
+          { name: "Rosewood", color: "#C48B96", photoUrl: "https://raw.githubusercontent.com/hmtex-id/Hm.id/main/IMG_2240.jpeg" },
+          { name: "Bronze Amber", color: "#B88C5A", photoUrl: "https://raw.githubusercontent.com/hmtex-id/Hm.id/main/IMG_2239.jpeg" }
+        ]
+      },
+      {
+        name: "Baby silk",
+        category: "Super Lembut & Adem",
+        tags: ["adem", "flowy", "pesta"],
+        soldText: "Ecer & Roll",
+        description: "Lebar ±150 cm. Tekstur sangat lembut seperti sutra bayi dengan jatuh bahan yang halus dan nyaman dipakai seharian.",
+        shopeeUrl: "https://s.shopee.co.id/7fbpTsuUxR",
+        tiktokUrl: "https://www.tiktok.com/@hm.kain",
+        coverUrl: "https://raw.githubusercontent.com/hmtex-id/Hm.id/main/66fe9019-b776-4baa-8221-0d461044022a.jpeg",
+        variants: [
+          { name: "Stripe Mono", color: "#2D2D34", photoUrl: "https://raw.githubusercontent.com/hmtex-id/Hm.id/main/IMG_1879.jpeg" },
+          { name: "Paisley Navy", color: "#364559", photoUrl: "https://raw.githubusercontent.com/hmtex-id/Hm.id/main/66fe9019-b776-4baa-8221-0d461044022a.jpeg" },
+          { name: "Ocean Leaf", color: "#3B6E8C", photoUrl: "https://raw.githubusercontent.com/hmtex-id/Hm.id/main/31902c59-7d3e-4b22-bc00-01b9a98885c0.jpeg" }
+        ]
+      }
+    ];
+
+    // Kartu informasi toko
+    const STORE_CARD_HTML = `
+      <div class="rounded-3xl bg-[#FCF9F5] border border-[#E2D5C1] p-5 shadow-sm space-y-4">
+        <div class="flex items-start justify-between gap-2">
+          <div>
+            <div class="font-serif-display font-bold text-xl text-[#231917] leading-tight">HM TEX</div>
+            <div class="text-[11px] font-bold tracking-wider uppercase brand-maroon mt-0.5">
+              CIPADU TANGERANG SELATAN
+            </div>
+          </div>
+          <span class="text-xs font-semibold px-3 py-1 rounded-full bg-[#F3ECE0] border border-[#DEC9A4] text-[#3B2E2A] shrink-0">
+            Ecer &amp; Grosir Roll
+          </span>
+        </div>
+
+        <div class="space-y-2 text-sm text-[#3B2E2A]">
+          <div class="flex items-center gap-2.5">
+            <svg class="w-4 h-4 brand-maroon shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span>Cipadu, Tangerang Selatan, Banten</span>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <svg class="w-4 h-4 brand-maroon shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            <span>Senin &ndash; Sabtu &bull; 08.30 &ndash; 17.00 WIB</span>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <svg class="w-4 h-4 brand-maroon shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            <span>Whatsapp: 0817-768-130</span>
+          </div>
+        </div>
+
+        <div class="border-t border-[#E6DDD0] pt-3.5 flex items-center justify-between gap-2 flex-wrap">
+          <span class="text-xs font-medium text-[#6B5D55]">Ikuti &amp; Belanja:</span>
+          <div class="flex items-center gap-2">
+            <a href="https://wa.me/62817768130" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="w-9 h-9 rounded-full border border-[#E2D5C1] bg-[#FAF7F2] flex items-center justify-center text-[#25D366] hover:scale-105 transition">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm5.79 14.07c-.24.68-1.41 1.3-1.97 1.38-.5.07-1.15.1-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07s.76-2.18 1.03-2.48c.27-.3.6-.37.8-.37.2 0 .4.01.58.01.19 0 .44-.07.69.52.25.6.86 2.1.94 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.51-.15.18-.32.4-.45.53-.15.15-.31.31-.13.61.18.3.79 1.3 1.69 2.1 1.16 1.03 2.14 1.35 2.44 1.5.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.77.84 2.08.99.3.15.5.23.58.36.08.13.08.76-.16 1.44z" />
+              </svg>
+            </a>
+            <a href="https://www.instagram.com/hm.kain" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-9 h-9 rounded-full border border-[#E2D5C1] bg-[#FAF7F2] flex items-center justify-center text-[#E1306C] hover:scale-105 transition">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="https://www.facebook.com/search/top?q=HM%20TEX" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-9 h-9 rounded-full border border-[#E2D5C1] bg-[#FAF7F2] flex items-center justify-center text-[#1877F2] hover:scale-105 transition">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M13.5 22v-8.2h2.7l.4-3.2h-3.1V8.6c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.7v3.2h2.8V22h3z" />
+              </svg>
+            </a>
+            <a href="https://www.tiktok.com/@hm.kain" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="w-9 h-9 rounded-full border border-[#E2D5C1] bg-[#FAF7F2] flex items-center justify-center text-[#111827] hover:scale-105 transition">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
+              </svg>
+            </a>
+            <a href="https://s.shopee.co.id/8KrTpzrxhZ" target="_blank" rel="noopener noreferrer" aria-label="Shopee" class="w-9 h-9 rounded-full border border-[#E2D5C1] bg-[#FAF7F2] flex items-center justify-center text-[#EE4D2D] hover:scale-105 transition">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.5 7h-2.25a4.25 4.25 0 0 0-8.5 0H5.5A1.5 1.5 0 0 0 4 8.5v11A1.5 1.5 0 0 0 5.5 21h13a1.5 1.5 0 0 0 1.5-1.5v-11A1.5 1.5 0 0 0 18.5 7zM12 4.5A2.75 2.75 0 0 1 14.75 7h-5.5A2.75 2.75 0 0 1 12 4.5zm1.95 11.4c-.42.42-1.08.6-1.95.6-.88 0-1.64-.2-2.25-.6l.65-1.15c.47.31 1.05.47 1.63.47.62 0 1.05-.24 1.05-.67 0-.45-.45-.68-1.22-.94-.94-.32-1.78-.74-1.78-1.78 0-.96.78-1.65 1.92-1.65.72 0 1.38.2 1.88.55l-.62 1.12c-.4-.27-.86-.41-1.28-.41-.52 0-.84.22-.84.57 0 .38.4.58 1.18.85.98.34 1.82.76 1.82 1.85 0 .45-.16.84-.49 1.19z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="text-center text-[11px] text-[#7A6B60] pt-1">
+          &copy; 2020 HM TEX Tangerang. Hak Cipta Dilindungi.
+        </div>
+      </div>
+    `;
+
+    // Merender kartu toko pada tiap tab
+    function renderStoreCards() {
+      ['store-card-home', 'store-card-order', 'store-card-maps'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.innerHTML = STORE_CARD_HTML;
+      });
+    }
+
+    // Merender grid katalog sesuai filter dan pencarian
+    function renderCatalog() {
+      const grid = document.getElementById('catalog-grid');
+      const emptyState = document.getElementById('catalog-empty');
+      const countBadge = document.getElementById('catalog-count-badge');
+      const clearBtn = document.getElementById('catalog-clear-btn');
+      const searchInput = document.getElementById('catalog-search');
+
+      if (!grid) return;
+
+      const query = (searchInput ? searchInput.value : '').trim().toLowerCase();
+      const activeFilter = window.__catalogFilter || 'all';
+
+      if (clearBtn) {
+        clearBtn.classList.toggle('hidden', query.length === 0);
+        clearBtn.classList.toggle('flex', query.length > 0);
+      }
+
+      const filteredItems = FABRICS
+        .map((fabric, originalIdx) => ({ fabric, originalIdx }))
+        .filter(({ fabric }) => {
+          const matchesFilter = activeFilter === 'all' || (Array.isArray(fabric.tags) && fabric.tags.includes(activeFilter));
+          const haystack = `${fabric.name} ${fabric.category} ${fabric.description}`.toLowerCase();
+          const matchesQuery = !query || haystack.includes(query);
+          return matchesFilter && matchesQuery;
+        });
+
+      if (countBadge) {
+        countBadge.textContent = `${filteredItems.length} Jenis`;
+      }
+
+      if (filteredItems.length === 0) {
+        grid.innerHTML = '';
+        if (emptyState) emptyState.classList.remove('hidden');
+        return;
+      }
+
+      if (emptyState) emptyState.classList.add('hidden');
+
+      grid.innerHTML = filteredItems.map(({ fabric, originalIdx }) => {
+        const firstVar = fabric.variants[0] || { name: 'Variasi 1', color: '#E9C4C4', photoUrl: '' };
+        const coverPhotoUrl = fabric.coverUrl || firstVar.photoUrl;
+
+        const mediaContent = coverPhotoUrl
+          ? `<img src="${coverPhotoUrl}" alt="${fabric.name}" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+             <div style="display:none; background: linear-gradient(145deg, ${firstVar.color} 0%, #FAF7F2 100%)" class="w-full h-full items-center justify-center p-3 text-center">
+               <span class="px-3 py-1 rounded-full bg-[#FCF9F5]/90 text-xs font-semibold text-[#2A211E] shadow-sm">${firstVar.name}</span>
+             </div>`
+          : `<div style="background: linear-gradient(145deg, ${firstVar.color} 0%, #F3ECE0 100%)" class="w-full h-full flex flex-col items-center justify-center p-4 text-center gap-2">
+               <div class="w-16 h-16 rounded-full border-2 border-[#FCF9F5] shadow-md flex items-center justify-center" style="background-color:${firstVar.color}">
+                 <span class="text-[10px] font-bold tracking-wider uppercase text-[#231917] bg-[#FCF9F5]/85 px-2 py-0.5 rounded-full">HM TEX</span>
+               </div>
+               <span class="px-2.5 py-0.5 rounded-full bg-[#FCF9F5]/90 text-[11px] font-semibold text-[#2A211E] shadow-sm">${firstVar.name}</span>
+             </div>`;
+
+        return `
+          <button type="button" onclick="openProductModal(${originalIdx})" class="group text-left rounded-xl bg-[#FCF9F5] border border-[#E2D5C1] overflow-hidden shadow-2xs hover:border-[#C5A87A] transition flex flex-col">
+            <div class="relative w-full aspect-square overflow-hidden bg-[#F3ECE0]">
+              ${mediaContent}
+              <span class="absolute top-2 left-2 w-7 h-7 rounded-md bg-[#FCF9F5]/95 border border-[#DEC9A4] backdrop-blur flex items-center justify-center shadow-2xs">
+                <svg class="w-4 h-4" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect x="34" y="20" width="9" height="80" fill="#7A1C32" />
+                  <rect x="77" y="20" width="9" height="80" fill="#7A1C32" />
+                  <path d="M22 36L22 76H30V48.5L60 66L90 48.5V76H98V36L60 57.5L22 36Z" fill="#7A1C32" />
+                </svg>
+              </span>
+              <div class="grid grid-cols-2 text-[10px] leading-tight font-bold">
+                <div class="bg-[#1B6B4A] text-[#FAF7F2] px-2 py-1 flex items-center justify-between gap-1">
+                  <span>XTRA<br><span class="font-semibold opacity-95">Gratis Ongkir*</span></span>
+                </div>
+                <div class="bg-[#DEC9A4] text-[#231917] px-2 py-1 flex items-center justify-between gap-1">
+                  <span>Hemat pakai<br><span class="font-extrabold">Bonus</span></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-2.5 flex flex-col">
+              <div class="text-[13px] font-medium text-[#231917] leading-snug line-clamp-1">
+                ${fabric.name}
+              </div>
+              <div class="mt-1.5 text-[11px] font-semibold text-[#1B6B4A]">
+                Ecer &bull; Harga di Shopee per 0,5 m
+              </div>
+            </div>
+          </button>
+        `;
+      }).join('');
+    }
+
+    let currentFabricIndex = 0;
+    let currentVariantIndex = 0;
+
+    // Navigasi antar tab utama
+    function switchTab(tabName) {
+      document.querySelectorAll('.page-section').forEach((sec) => {
+        sec.classList.toggle('hidden', sec.id !== `page-${tabName}`);
+      });
+
+      document.querySelectorAll('.nav-btn').forEach((btn) => {
+        const isActive = btn.dataset.tab === tabName;
+        btn.classList.toggle('brand-maroon', isActive);
+        btn.classList.toggle('font-semibold', isActive);
+        btn.classList.toggle('text-[#6B5D55]', !isActive);
+        btn.classList.toggle('font-medium', !isActive);
+      });
+
+      if (tabName === 'catalog') {
+        renderCatalog();
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Filter kategori katalog
+    function setCatalogFilter(filterKey) {
+      window.__catalogFilter = filterKey || 'all';
+      document.querySelectorAll('.catalog-filter-btn').forEach((btn) => {
+        const active = btn.dataset.filter === window.__catalogFilter;
+        btn.className = active
+          ? 'catalog-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#231917] text-[#FAF7F2] shrink-0 transition'
+          : 'catalog-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#FCF9F5] border border-[#E2D5C1] text-[#4A3E39] hover:border-[#C5A87A] shrink-0 transition';
+      });
+      renderCatalog();
+    }
+
+    function filterCatalog() {
+      renderCatalog();
+    }
+
+    function clearCatalogSearch() {
+      const input = document.getElementById('catalog-search');
+      if (input) input.value = '';
+      renderCatalog();
+    }
+
+    function resetCatalogFilters() {
+      const input = document.getElementById('catalog-search');
+      if (input) input.value = '';
+      setCatalogFilter('all');
+    }
+
+    // Modal detail kain
+    function openProductModal(fabricIdx) {
+      currentFabricIndex = fabricIdx;
+      currentVariantIndex = 0;
+      const fabric = FABRICS[fabricIdx];
+      if (!fabric) return;
+
+      const modal = document.getElementById('product-modal');
+      if (!modal) return;
+
+      const badgeEl = document.getElementById('modal-category-badge');
+      const nameEl = document.getElementById('modal-fabric-name');
+      const descEl = document.getElementById('modal-fabric-desc');
+      const soldEl = document.getElementById('modal-sold-count');
+      const countEl = document.getElementById('modal-variant-count');
+      const shopeeEl = document.getElementById('modal-shopee-link');
+      const tiktokEl = document.getElementById('modal-tiktok-link');
+
+      if (badgeEl) badgeEl.textContent = fabric.category || 'KATALOG';
+      if (nameEl) nameEl.textContent = fabric.name;
+      if (descEl) descEl.textContent = fabric.description;
+      if (soldEl) soldEl.textContent = fabric.soldText || '';
+      const activeVariants = (fabric.variants || []).slice(0, 3);
+      if (countEl) countEl.textContent = `${activeVariants.length} Variasi Tersedia`;
+      if (shopeeEl) shopeeEl.href = fabric.shopeeUrl || 'https://s.shopee.co.id/8KrTpzrxhZ';
+      if (tiktokEl) tiktokEl.href = fabric.tiktokUrl || 'https://www.tiktok.com/@hm.kain';
+
+      updateModalView();
+      modal.classList.remove('hidden');
+    }
+
+    function closeProductModal() {
+      const modal = document.getElementById('product-modal');
+      if (modal) modal.classList.add('hidden');
+    }
+
+    function selectVariant(variantIdx) {
+      currentVariantIndex = variantIdx;
+      updateModalView();
+    }
+
+    // Sinkronisasi tampilan variasi aktif di dalam modal
+    function updateModalView() {
+      const fabric = FABRICS[currentFabricIndex];
+      if (!fabric) return;
+
+      const activeVariants = (fabric.variants || []).slice(0, 3);
+      const variant = activeVariants[currentVariantIndex] || activeVariants[0];
+      const counterEl = document.getElementById('modal-counter-badge');
+      const imgEl = document.getElementById('modal-fabric-img');
+      const fallbackEl = document.getElementById('modal-fabric-fallback');
+      const circleEl = document.getElementById('modal-color-circle');
+      const labelEl = document.getElementById('modal-color-label');
+
+      if (counterEl) counterEl.textContent = `${currentVariantIndex + 1}/${activeVariants.length}`;
+      if (variant.photoUrl) {
+        imgEl.src = variant.photoUrl;
+        imgEl.alt = `${fabric.name} - ${variant.name}`;
+        imgEl.classList.remove('hidden');
+        fallbackEl.classList.add('hidden');
+      } else {
+        imgEl.classList.add('hidden');
+        fallbackEl.classList.remove('hidden');
+        fallbackEl.style.background = `linear-gradient(145deg, ${variant.color} 0%, #FAF7F2 100%)`;
+        if (circleEl) circleEl.style.backgroundColor = variant.color;
+        if (labelEl) labelEl.textContent = variant.name;
+      }
+
+      const listEl = document.getElementById('modal-variant-list');
+      if (listEl) {
+        listEl.innerHTML = activeVariants.map((v, idx) => {
+          const isSelected = idx === currentVariantIndex;
+          const borderClass = isSelected ? 'border-[#7A1C32] ring-1 ring-[#7A1C32]' : 'border-[#E2D5C1]';
+          const thumbInner = v.photoUrl
+            ? `<img src="${v.photoUrl}" alt="${v.name}" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+               <span style="display:none; background:${v.color}" class="w-full h-full block"></span>`
+            : `<span style="background:${v.color}" class="w-full h-full block"></span>`;
+
+          return `
+            <button type="button" onclick="selectVariant(${idx})" title="${v.name}" class="w-12 h-12 rounded-lg border-2 ${borderClass} overflow-hidden shrink-0 transition">
+              ${thumbInner}
+            </button>
+          `;
+        }).join('');
+      }
+    }
+
+    // Notifikasi singkat
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      if (!toast) return;
+      toast.textContent = msg || 'Tersalin!';
+      toast.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 2000);
+    }
+
+    // Salin alamat lokasi toko
+    function copyAddress() {
+      const addr = "HM TEX, Jl. KH. Wahid Hasyim, Cipadu, Tangerang Selatan";
+      try {
+        const temp = document.createElement('textarea');
+        temp.value = addr;
+        document.body.appendChild(temp);
+        temp.select();
+        document.execCommand('copy');
+        document.body.removeChild(temp);
+      } catch (e) {
+        // Abaikan bila clipboard tidak tersedia
+      }
+      showToast('Alamat disalin');
+    }
+
+    // Inisialisasi saat halaman dimuat
+    document.addEventListener('DOMContentLoaded', () => {
+      window.__catalogFilter = 'all';
+      renderStoreCards();
+      renderCatalog();
+    });
+  </script>
+</body>
+</html>
